@@ -1,0 +1,296 @@
+{
+  "id": "MI_kwDOB4jhdM4BLdsJ",
+  "number": 455,
+  "url": "https://github.com/AndroidDagashi/AndroidDagashi/milestone/455",
+  "title": "455 2026-11-29",
+  "closedAt": "2026-11-29T11:26:06Z",
+  "description": "Playの高精度位置情報に新要件, HotSwanが無料に, AppFunctions 1.0.0, Shopifyのエージェント時代のセキュリティ, Nav3のコールバック設計, FlexBoxとGrid, など",
+  "issues": {
+    "totalCount": 11,
+    "pageInfo": {
+      "startCursor": "Y3Vyc29yOnYyOpLPf________5vPAAAAAY4HZ9s=",
+      "endCursor": "Y3Vyc29yOnYyOpLPf_______-7PPAAAAAY4Hz64=",
+      "hasPreviousPage": false,
+      "hasNextPage": false
+    },
+    "nodes": [
+      {
+        "url": "https://github.com/AndroidDagashi/AndroidDagashi/issues/3993",
+        "title": "Google Play、2027年1月27日から高精度の位置情報（ACCESS_FINE_LOCATION）に新要件",
+        "body": "2027年1月27日から、Google Playの位置情報権限のポリシーが変わります。Android 17（API 37）以上をターゲットにするアプリは、1回限りや低頻度の高精度位置情報の取得にAndroidのlocation buttonを使う必要があります。引き続きACCESS_FINE_LOCATIONが必要な場合は、おおよその位置情報やlocation buttonでは足りない理由をPlay Consoleで申告します。\nhttps://support.google.com/googleplay/android-developer/answer/16909972",
+        "labels": {
+          "nodes": []
+        },
+        "comments": {
+          "totalCount": 0,
+          "pageInfo": {
+            "startCursor": null,
+            "endCursor": null,
+            "hasPreviousPage": false,
+            "hasNextPage": false
+          },
+          "nodes": []
+        }
+      },
+      {
+        "url": "https://github.com/AndroidDagashi/AndroidDagashi/issues/3994",
+        "title": "Compose HotSwanがすべてのユーザーに完全無料で提供開始",
+        "body": "AndroidとCompose Multiplatform向けのホットリロードツールCompose HotSwanが、完全に無料になったとskydoves氏が告知しています。Android StudioとIntelliJ IDEAのプラグインで、実行中のアプリにコードの変更をその場で反映できます。Android実機、iOSシミュレータ、Compose Desktopに対応しています。\nhttps://www.reddit.com/r/androiddev/comments/1y6pbmz/compose_hot_reload_for_androidcmp_is_completely/",
+        "labels": {
+          "nodes": [
+            {
+              "name": "reddit",
+              "description": "",
+              "color": "d93f0b"
+            },
+            {
+              "name": "Jetpack Compose",
+              "description": "",
+              "color": "006b75"
+            }
+          ]
+        },
+        "comments": {
+          "totalCount": 0,
+          "pageInfo": {
+            "startCursor": null,
+            "endCursor": null,
+            "hasPreviousPage": false,
+            "hasNextPage": false
+          },
+          "nodes": []
+        }
+      },
+      {
+        "url": "https://github.com/AndroidDagashi/AndroidDagashi/issues/3995",
+        "title": "AppFunctions 1.0.0が安定版に",
+        "body": "アプリの機能やデータをAIアシスタントに公開し、端末上で呼び出してもらうためのandroidx.appfunctionsが安定版になりました。KSPコンパイラ（appfunctions-compiler）とテスト用のアーティファクトも用意されています。Google Playでは、AppFunctions APIに関するポリシーが2027年4月14日に発効します。\nhttps://developer.android.com/jetpack/androidx/releases/appfunctions",
+        "labels": {
+          "nodes": [
+            {
+              "name": "AI",
+              "description": "",
+              "color": "fe6d43"
+            }
+          ]
+        },
+        "comments": {
+          "totalCount": 0,
+          "pageInfo": {
+            "startCursor": null,
+            "endCursor": null,
+            "hasPreviousPage": false,
+            "hasNextPage": false
+          },
+          "nodes": []
+        }
+      },
+      {
+        "url": "https://github.com/AndroidDagashi/AndroidDagashi/issues/3996",
+        "title": "Shopify、エージェント時代にセキュアなモバイルアプリを作る",
+        "body": "ShopifyのモバイルチームではAIエージェントの導入で変更量が大きく増え、12週間のアプリ再構築では週平均約43.4万行が変更されたそうです（前年は週約3.9万行）。ディープリンク、WebView、Keystoreなどの攻撃対象領域をマップとして管理し、変更があった項目だけをエージェントが毎日レビューしてSlackに要約を投稿する体制を紹介しています。\nhttps://shopify.engineering/secure-agentic-apps",
+        "labels": {
+          "nodes": [
+            {
+              "name": "AI",
+              "description": "",
+              "color": "fe6d43"
+            },
+            {
+              "name": "security",
+              "description": "",
+              "color": "2d754b"
+            }
+          ]
+        },
+        "comments": {
+          "totalCount": 0,
+          "pageInfo": {
+            "startCursor": null,
+            "endCursor": null,
+            "hasPreviousPage": false,
+            "hasNextPage": false
+          },
+          "nodes": []
+        }
+      },
+      {
+        "url": "https://github.com/AndroidDagashi/AndroidDagashi/issues/3997",
+        "title": "1つのComposableに引数が多すぎる？ Navigation 3の遷移コールバックの扱い方",
+        "body": "Navigation 3で遷移先ごとにコールバックを渡すと、画面のComposableの引数が増えていきます。CompositionLocalに隠す対策がよく使われますが、筆者は反対しています。シグネチャから見えなくなるだけで遷移先は追いにくくなり、提供し忘れると実行時にクラッシュするためです。遷移先の多さはアプリ本来の複雑さなので、引数として明示すべきだとしています。\nhttps://rengwuxian.com/blog/nav-3-multi-out-en/",
+        "labels": {
+          "nodes": [
+            {
+              "name": "Jetpack Compose",
+              "description": "",
+              "color": "006b75"
+            }
+          ]
+        },
+        "comments": {
+          "totalCount": 0,
+          "pageInfo": {
+            "startCursor": null,
+            "endCursor": null,
+            "hasPreviousPage": false,
+            "hasNextPage": false
+          },
+          "nodes": []
+        }
+      },
+      {
+        "url": "https://github.com/AndroidDagashi/AndroidDagashi/issues/3998",
+        "title": "Compose MultiplatformアプリをWebサイトとして成立させるまで",
+        "body": "Compose Multiplatform（Wasm）のアプリをブラウザで動かすのはコミット1つで済んだものの、Webサイトとしてまともに動かすには37コミット・約2,300行が必要だったという記録です。キャッシュ用のコンテンツハッシュ、URLルーティングと戻る操作、フォントのサブセット化（212KB→37KB）、SafariのWasm tail callバグの回避などを扱っています。\nhttps://vladleesi.dev/posts/2026-11-19-teaching-a-compose-multiplatform-app-to-be-a-website.html",
+        "labels": {
+          "nodes": [
+            {
+              "name": "X-Plat",
+              "description": "",
+              "color": "efd4a0"
+            }
+          ]
+        },
+        "comments": {
+          "totalCount": 0,
+          "pageInfo": {
+            "startCursor": null,
+            "endCursor": null,
+            "hasPreviousPage": false,
+            "hasNextPage": false
+          },
+          "nodes": []
+        }
+      },
+      {
+        "url": "https://github.com/AndroidDagashi/AndroidDagashi/issues/3999",
+        "title": "Compose 1.13でFlexBoxとGridがstableに！ 触って分かるデモアプリを作った",
+        "body": "Compose 1.13でstableになったFlexBoxとGridを、スライダーで操作できるデモアプリで解説しています。Gridはfr/minmaxのトラック、span、名前付きareaに対応し、非推奨になったCompose版ConstraintLayoutからの移行先になります。frやAutoのトラックに入れたLazyColumnがクラッシュするなど、ハマりどころもまとめられています。\nhttps://zenn.dev/inoma/articles/20daa3d4b30232",
+        "labels": {
+          "nodes": [
+            {
+              "name": "Jetpack Compose",
+              "description": "",
+              "color": "006b75"
+            }
+          ]
+        },
+        "comments": {
+          "totalCount": 0,
+          "pageInfo": {
+            "startCursor": null,
+            "endCursor": null,
+            "hasPreviousPage": false,
+            "hasNextPage": false
+          },
+          "nodes": []
+        }
+      },
+      {
+        "url": "https://github.com/AndroidDagashi/AndroidDagashi/issues/4000",
+        "title": "uiautomator dumpで2.2秒かかるUIツリーの取得を、app_process経由で13msに",
+        "body": "ブラックボックスなUI自動化向けのOSS、phonedriver（Rust＋約40KBのJavaヘルパー、AGPL-3.0）の紹介です。scrcpyと同じくadbでdexを送ってapp_processで起動し、UiAutomationの接続を保ち続けることで、画面の読み取りをAPI 37エミュレータで中央値12.7msにしたそうです（uiautomator dumpは約2.16秒）。APKのインストールもrootも不要です。\nhttps://www.reddit.com/r/androiddev/comments/1y6akz3/reading_androids_ui_tree_in_13ms_via_app_process/",
+        "labels": {
+          "nodes": [
+            {
+              "name": "reddit",
+              "description": "",
+              "color": "d93f0b"
+            },
+            {
+              "name": "test",
+              "description": "",
+              "color": "597fcc"
+            }
+          ]
+        },
+        "comments": {
+          "totalCount": 0,
+          "pageInfo": {
+            "startCursor": null,
+            "endCursor": null,
+            "hasPreviousPage": false,
+            "hasNextPage": false
+          },
+          "nodes": []
+        }
+      },
+      {
+        "url": "https://github.com/AndroidDagashi/AndroidDagashi/issues/4001",
+        "title": "KMPで作った美術館風のスクロール演出、KMPOddScroll",
+        "body": "美術館の展示のようなアニメーション付きのインタラクションを、Kotlin Multiplatformで実装したデモです。ソースコードがGitHubで公開されていて、ブラウザで動くライブデモもあります。今週のr/androiddevで最も人気を集めたスレッドでした。\nhttps://www.reddit.com/r/androiddev/comments/1y6mo4j/museum_experience_with_kotlin/",
+        "labels": {
+          "nodes": [
+            {
+              "name": "reddit",
+              "description": "",
+              "color": "d93f0b"
+            },
+            {
+              "name": "X-Plat",
+              "description": "",
+              "color": "efd4a0"
+            }
+          ]
+        },
+        "comments": {
+          "totalCount": 0,
+          "pageInfo": {
+            "startCursor": null,
+            "endCursor": null,
+            "hasPreviousPage": false,
+            "hasNextPage": false
+          },
+          "nodes": []
+        }
+      },
+      {
+        "url": "https://github.com/AndroidDagashi/AndroidDagashi/issues/4002",
+        "title": "DustDissolve: 任意のComposableを塵にするJetpack Composeのエフェクト（AGSL）",
+        "body": "クーポンが塵になって消えるインタラクションを、Jetpack Composeのライブラリとして作り直したものです。AGSLで実装されていてAndroid 13以上で動き、それより前のバージョン（Android 7.0以上）にはフォールバックが用意されています。ライセンスはMITです。\nhttps://www.reddit.com/r/androiddev/comments/1y4r5lr/dustdissolve_a_jetpack_compose_effect_that_turns/",
+        "labels": {
+          "nodes": [
+            {
+              "name": "reddit",
+              "description": "",
+              "color": "d93f0b"
+            },
+            {
+              "name": "Jetpack Compose",
+              "description": "",
+              "color": "006b75"
+            }
+          ]
+        },
+        "comments": {
+          "totalCount": 0,
+          "pageInfo": {
+            "startCursor": null,
+            "endCursor": null,
+            "hasPreviousPage": false,
+            "hasNextPage": false
+          },
+          "nodes": []
+        }
+      },
+      {
+        "url": "https://github.com/AndroidDagashi/AndroidDagashi/issues/4003",
+        "title": "モバイルアプリ向けの広告SDKをアップデートする",
+        "body": "レシート投稿アプリ「ONE」で、AdMobをGMA Next-Gen SDK for Androidに移行し、Ad Preload APIを導入した事例です。プリロードのバッファにはアプリ全体で上限があるため、起動直後に出す広告だけを起動時に、奥の画面の広告は直前の画面でプリロードする設計を勧めています。リワード広告をタップ直後に表示できるようになったそうです。\nhttps://zenn.dev/wed_engineering/articles/d34305b12a0fa3",
+        "labels": {
+          "nodes": []
+        },
+        "comments": {
+          "totalCount": 0,
+          "pageInfo": {
+            "startCursor": null,
+            "endCursor": null,
+            "hasPreviousPage": false,
+            "hasNextPage": false
+          },
+          "nodes": []
+        }
+      }
+    ]
+  }
+}
