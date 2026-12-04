@@ -2771,19 +2771,19 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@nuxt/devtools-assets@npm:4.2.2":
-  version: 4.2.2
-  resolution: "@nuxt/devtools-assets@npm:4.2.2"
-  checksum: 10c0/6378282147c2fff04492d16bc7cab5cb31ba2d05e4407bc4d8719a91312a1916299b8808d5f3b4a5cc8ebbacae7fe473345a8054b1dd742ce4e4a7e423119748
+"@nuxt/devtools-assets@npm:4.3.0":
+  version: 4.3.0
+  resolution: "@nuxt/devtools-assets@npm:4.3.0"
+  checksum: 10c0/8b796442ca297beb613e3686544540c344e30997f46d3d3235c3c90489b41ed01a76adcec1f47f7d85e6e4403c8800928e4adf0c972755138c1b864e70fd4500
   languageName: node
   linkType: hard
 
-"@nuxt/devtools-kit@npm:4.2.2":
-  version: 4.2.2
-  resolution: "@nuxt/devtools-kit@npm:4.2.2"
+"@nuxt/devtools-kit@npm:4.3.0":
+  version: 4.3.0
+  resolution: "@nuxt/devtools-kit@npm:4.3.0"
   dependencies:
     nostics: "npm:^1.4.0"
-    tinyexec: "npm:^1.3.1"
+    tinyexec: "npm:^1.4.0"
   peerDependencies:
     "@nuxt/kit": ^4.0.0-0 || ^5.0.0-0
     nitro: "*"
@@ -2794,7 +2794,7 @@ __metadata:
       optional: true
     nitropack:
       optional: true
-  checksum: 10c0/4387727a79ad63ffa8ba8f415f5637aaf177ef91adbf6f55cd0279b60997425cec4fd9332428fc0318c106383fc584a9127fcce4369b37aeb87ee89739f4a3fc
+  checksum: 10c0/f1a244db48c0eb89cf3ba831ab7985a42b7b2205d8553eda83dd10fe28502f7e7a3337c03c03629b650a015feadc4b98dd9bb742945ea67c9af558f85b984510
   languageName: node
   linkType: hard
 
@@ -2826,17 +2826,17 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@nuxt/devtools@npm:4.2.2":
-  version: 4.2.2
-  resolution: "@nuxt/devtools@npm:4.2.2"
+"@nuxt/devtools@npm:4.3.0":
+  version: 4.3.0
+  resolution: "@nuxt/devtools@npm:4.3.0"
   dependencies:
     "@devframes/hub": "npm:^1.4.0"
     "@devframes/plugin-assets": "npm:^1.4.0"
     "@devframes/plugin-code-server": "npm:^1.4.0"
     "@devframes/plugin-data-inspector": "npm:^1.4.0"
     "@devframes/plugin-og": "npm:^1.4.0"
-    "@nuxt/devtools-assets": "npm:4.2.2"
-    "@nuxt/devtools-kit": "npm:4.2.2"
+    "@nuxt/devtools-assets": "npm:4.3.0"
+    "@nuxt/devtools-kit": "npm:4.3.0"
     "@vitejs/devtools": "npm:^0.8.3"
     "@vitejs/devtools-kit": "npm:^0.8.3"
     consola: "npm:^3.4.2"
@@ -2855,7 +2855,7 @@ __metadata:
     tinyglobby: "npm:^0.2.17"
     unplugin: "npm:^3.7.0"
     verkit: "npm:^0.5.0"
-    vite-plugin-vue-devtools: "npm:^9.0.0-rc.3"
+    vite-plugin-vue-devtools: "npm:^9.0.0-rc.4"
     vite-plugin-vue-tracer: "npm:^1.7.0"
   peerDependencies:
     "@nuxt/kit": ^4.0.0-0 || ^5.0.0-0
@@ -2873,7 +2873,7 @@ __metadata:
       optional: true
     vite-plugin-inspect:
       optional: true
-  checksum: 10c0/40598659657aa9bd9d57e78895e2e322b468f3a377eb0991b955bbfb7c35306f5246a55636da55852ff7ac612791dbed612afa172abe00293098e278bc582922
+  checksum: 10c0/99802c80dec1cf5ed92182547bc24b4f62ef1c807ecc63d168af2689cd2ea306ddd0dc862ff24325f7d001fbcfa938ad4d98ce71bf558589c3ac9bbde792a312
   languageName: node
   linkType: hard
 
@@ -10702,7 +10702,7 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "site@workspace:packages/site"
   dependencies:
-    "@nuxt/devtools": "npm:4.2.2"
+    "@nuxt/devtools": "npm:4.3.0"
     "@nuxt/eslint": "npm:1.17.0"
     "@pinia/nuxt": "npm:1.0.3"
     "@tailwindcss/forms": "npm:0.5.11"
@@ -11963,7 +11963,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"vite-plugin-vue-devtools@npm:^9.0.0-rc.3":
+"vite-plugin-vue-devtools@npm:^9.0.0-rc.4":
   version: 9.0.0-rc.4
   resolution: "vite-plugin-vue-devtools@npm:9.0.0-rc.4"
   dependencies:
