@@ -1,0 +1,248 @@
+{
+  "id": "MI_kwDOB4jhdM4BNQNf",
+  "number": 457,
+  "url": "https://github.com/AndroidDagashi/AndroidDagashi/milestone/457",
+  "title": "457 2026-12-13",
+  "closedAt": "2026-12-13T10:19:18Z",
+  "description": "AS Rabbit 3でComposeへAI移行, ML Kit Decisions API, computedStateOf, ADK for Kotlin 2.0, Swift Exportがベータに, 大規模ビルドの公式ガイド, など",
+  "issues": {
+    "totalCount": 9,
+    "pageInfo": {
+      "startCursor": "Y3Vyc29yOnYyOpLPf________5vPAAAAAZ82VoE=",
+      "endCursor": "Y3Vyc29yOnYyOpLPf________HvPAAAAAZ_7H5Q=",
+      "hasPreviousPage": false,
+      "hasNextPage": false
+    },
+    "nodes": [
+      {
+        "url": "https://github.com/AndroidDagashi/AndroidDagashi/issues/4014",
+        "title": "Android Studio Rabbit 3が安定版に、エージェントでViewsのUIをComposeに移行",
+        "body": "Android Studio Rabbit 3が安定版になりました。XMLレイアウトを右クリックしてAI > Migrate to Composeを選ぶと、エージェントがViewsの画面をJetpack Composeに移行します。移行前後のスクリーンショットを比べて見た目を確かめ、テストも移行し、新しい画面をフィーチャーフラグの裏に置くこともできます。ほかにも、プロジェクトのファイルを変えずにエージェントがComposeプレビューでUIの案を複数作って見比べられる機能や、エージェントの長いタスクの進み具合を表示するProgress UIが追加されています。なお、12月17日以降は内蔵エージェントのモデルからGeminiが外れ、GeminiはAntigravityエージェントで使う形になるそうです。\nhttps://androidstudio.googleblog.com/2026/12/android-studio-rabbit-3-now-available.html\nhttps://developer.android.com/blog/posts/migrate-views-ui-to-jetpack-compose",
+        "labels": {
+          "nodes": [
+            {
+              "name": "AndroidStudio",
+              "description": "",
+              "color": "9BC363"
+            },
+            {
+              "name": "Jetpack Compose",
+              "description": "",
+              "color": "006b75"
+            },
+            {
+              "name": "AI",
+              "description": "",
+              "color": "fe6d43"
+            }
+          ]
+        },
+        "comments": {
+          "totalCount": 0,
+          "pageInfo": {
+            "startCursor": null,
+            "endCursor": null,
+            "hasPreviousPage": false,
+            "hasNextPage": false
+          },
+          "nodes": []
+        }
+      },
+      {
+        "url": "https://github.com/AndroidDagashi/AndroidDagashi/issues/4015",
+        "title": "端末上で選択肢を高速に選ばせるML Kit GenAI Decisions API（Alpha）",
+        "body": "ML KitにDecisions API（Alpha）が追加されました。テキストを生成させる代わりに、Yes/No、選択肢、スコアの形で端末上のモデルに一度で判断させ、確率と信頼度も返します。Gemini NanoをAICore経由で使うため、APKにモデルを入れる必要はありません。依存は`com.google.mlkit:genai-decision:1.0.0-alpha1`で、minSdkは26、今のところフォアグラウンドでのみ使えます。Google AI Edge GalleryにもデモのDecision Labが追加されています。\nhttps://developer.android.com/blog/posts/fast-calibrated-on-device-decisions-ml-kit-decisions-api\nhttps://developers.googleblog.com/on-device-structured-decisions-in-google-ai-edge-gallery/",
+        "labels": {
+          "nodes": [
+            {
+              "name": "AI",
+              "description": "",
+              "color": "fe6d43"
+            }
+          ]
+        },
+        "comments": {
+          "totalCount": 0,
+          "pageInfo": {
+            "startCursor": null,
+            "endCursor": null,
+            "hasPreviousPage": false,
+            "hasNextPage": false
+          },
+          "nodes": []
+        }
+      },
+      {
+        "url": "https://github.com/AndroidDagashi/AndroidDagashi/issues/4016",
+        "title": "Compose 1.13で追加されたcomputedStateOfとderivedStateOfの違い",
+        "body": "Compose Runtime 1.13で、derivedStateOfの代わりに使える`computedStateOf`が追加されました。どちらも計算結果が変わったときだけ読み手を再コンポーズさせる点は同じですが、derivedStateOfは計算結果をキャッシュし、computedStateOfはキャッシュせず`.value`を読むたびに計算します。リリースノートでは、キャッシュのコストのほうが高いことが多いとして、迷ったらcomputedStateOfを使うよう勧めています。\nhttps://qiita.com/YuukiYoshida/items/76cf83fe20566170f531\nhttps://proandroiddev.com/skip-the-cache-when-computedstateof-beats-derivedstateof-in-compose-699df7098af5",
+        "labels": {
+          "nodes": [
+            {
+              "name": "Jetpack Compose",
+              "description": "",
+              "color": "006b75"
+            }
+          ]
+        },
+        "comments": {
+          "totalCount": 0,
+          "pageInfo": {
+            "startCursor": null,
+            "endCursor": null,
+            "hasPreviousPage": false,
+            "hasNextPage": false
+          },
+          "nodes": []
+        }
+      },
+      {
+        "url": "https://github.com/AndroidDagashi/AndroidDagashi/issues/4017",
+        "title": "ADK for Kotlin 2.0、グラフベースのワークフローに対応",
+        "body": "Kotlin向けのエージェント開発キットADK for Kotlin 2.0が公開されました。型付きのノードをKotlin DSLでつなぐグラフベースのワークフロー、ノードごとのタイムアウトやリトライ、人による確認の待ち受けなどが追加されています。Android上でも使え、Android向けの新しいML Kit GenAIのエージェント系APIは内部でADK for Kotlinを使っているそうです。\nhttps://developers.googleblog.com/announcing-adk-for-kotlin-20-graph-based-workflows-and-production-ready-agents-for-the-jvm/",
+        "labels": {
+          "nodes": [
+            {
+              "name": "Kotlin",
+              "description": "",
+              "color": "EC953C"
+            },
+            {
+              "name": "AI",
+              "description": "",
+              "color": "fe6d43"
+            }
+          ]
+        },
+        "comments": {
+          "totalCount": 0,
+          "pageInfo": {
+            "startCursor": null,
+            "endCursor": null,
+            "hasPreviousPage": false,
+            "hasNextPage": false
+          },
+          "nodes": []
+        }
+      },
+      {
+        "url": "https://github.com/AndroidDagashi/AndroidDagashi/issues/4018",
+        "title": "Swift Exportがベータに",
+        "body": "Kotlin 2.5.0から、Swift Exportがベータになりました。KMPの共通コードを、Objective-Cを挟まずにSwiftのAPIとして公開できます。suspend関数は`try await`で呼べ、FlowはSwiftの`AsyncSequence`として受け取れます。sealed classには`sealedType()`が生成され、Swiftのswitchで網羅的に分岐できます。Xcode 16以上とiOS 18以上が必要で、CocoaPodsには対応していないため、Swift Packageなどへの移行が必要です。\nhttps://blog.jetbrains.com/kotlin/2026/12/swift-export-goes-beta/",
+        "labels": {
+          "nodes": [
+            {
+              "name": "Kotlin",
+              "description": "",
+              "color": "EC953C"
+            },
+            {
+              "name": "X-Plat",
+              "description": "",
+              "color": "efd4a0"
+            }
+          ]
+        },
+        "comments": {
+          "totalCount": 0,
+          "pageInfo": {
+            "startCursor": null,
+            "endCursor": null,
+            "hasPreviousPage": false,
+            "hasNextPage": false
+          },
+          "nodes": []
+        }
+      },
+      {
+        "url": "https://github.com/AndroidDagashi/AndroidDagashi/issues/4019",
+        "title": "大規模プロジェクト向けのビルドの公式ガイド",
+        "body": "大規模なAndroidプロジェクト向けに、ビルドについて踏み込んだ推奨をまとめた公式ガイドが公開されました。設定キャッシュやビルドキャッシュなどのGradleプロパティ、build-logicにまとめたconvention plugin、Android以外のロジックはJVMモジュールにすること、product flavorを使わず別のappモジュールにすること、ライブラリモジュールではdebugビルドタイプを無効にすることなどが挙げられています。サンプルのリポジトリandroid/build-snippetsも公開されています。\nhttps://developer.android.com/blog/posts/opinionated-build-guidance-for-large-projects",
+        "labels": {
+          "nodes": []
+        },
+        "comments": {
+          "totalCount": 0,
+          "pageInfo": {
+            "startCursor": null,
+            "endCursor": null,
+            "hasPreviousPage": false,
+            "hasNextPage": false
+          },
+          "nodes": []
+        }
+      },
+      {
+        "url": "https://github.com/AndroidDagashi/AndroidDagashi/issues/4020",
+        "title": "PorterがProfilingManagerでANRを56%削減",
+        "body": "配送サービスのPorterが、ProfilingManagerを使ってユーザーが体感するANRを56%、P99のメモリ使用量を35%減らした事例です。起動時のトレースで`Application.onCreate()`中の同期的な`WorkManager.initialize()`を見つけたり、Javaヒープが閾値を超えたときにヒープダンプを取ってActivityのリークを見つけたりしています。キャンセルされない位置情報リクエストがMainActivityを25個保持していた、サードパーティSDKのWorkerが自分を再登録し続けてヒープの65%を占めていた、といった原因が紹介されています。\nhttps://developer.android.com/blog/posts/porter-cut-anrs-memory-use-profiling-manager",
+        "labels": {
+          "nodes": []
+        },
+        "comments": {
+          "totalCount": 0,
+          "pageInfo": {
+            "startCursor": null,
+            "endCursor": null,
+            "hasPreviousPage": false,
+            "hasNextPage": false
+          },
+          "nodes": []
+        }
+      },
+      {
+        "url": "https://github.com/AndroidDagashi/AndroidDagashi/issues/4021",
+        "title": "Material3 1.6のNavigationTransitionsでNavigation 3の画面遷移アニメーション",
+        "body": "Compose Material3 1.6.0-alpha01で追加された`HorizontalSharedAxisNavigationTransitions`と`FadeThroughNavigationTransitions`を、Navigation 3の`NavDisplay`に渡して画面遷移アニメーションを付ける記事です。画面間を進む・戻る遷移にはshared axis、ボトムバーのタブのように位置関係のない画面にはfade throughを使います。予測型「戻る」にも対応しています。\nhttps://qiita.com/Nabe1216/items/5bad0ed7d8903046fb2f",
+        "labels": {
+          "nodes": [
+            {
+              "name": "Jetpack Compose",
+              "description": "",
+              "color": "006b75"
+            }
+          ]
+        },
+        "comments": {
+          "totalCount": 0,
+          "pageInfo": {
+            "startCursor": null,
+            "endCursor": null,
+            "hasPreviousPage": false,
+            "hasNextPage": false
+          },
+          "nodes": []
+        }
+      },
+      {
+        "url": "https://github.com/AndroidDagashi/AndroidDagashi/issues/4022",
+        "title": "Android CLIの隠し機能apksimで、エミュレータなしにAPKを動かしてCIでUIテストを回す",
+        "body": "Android CLIには、`ANDROID_CLI_APKSIM=1`を付けたときだけ使える実験的な機能apksimがあり、エミュレータを使わずにAPKをMacやLinux上で直接動かせます。記事では、起動が約1.6秒、メモリが約0.5GBで済むことや、adbdモードにするとadbから端末として見え、AGP 9.5.3ならconnectedAndroidTestがそのまま通ることを検証しています。GitHub Actionsのubuntu-latestではKVMなしで動き、テストの準備から終了までがエミュレータ（API 37）の約4分15秒に対して約15秒でした。他のアプリへのIntentが解決できない、システムUIが無い、タイムゾーンがUTC固定といった制限や、AGP 8系では動かない理由もまとめられています。\nhttps://zenn.dev/syarihu/articles/bbfb782fef0ebc",
+        "labels": {
+          "nodes": [
+            {
+              "name": "test",
+              "description": "",
+              "color": "597fcc"
+            },
+            {
+              "name": "CI/CD",
+              "description": "Continuous Integration/Deployment",
+              "color": "006b75"
+            }
+          ]
+        },
+        "comments": {
+          "totalCount": 0,
+          "pageInfo": {
+            "startCursor": null,
+            "endCursor": null,
+            "hasPreviousPage": false,
+            "hasNextPage": false
+          },
+          "nodes": []
+        }
+      }
+    ]
+  }
+}
