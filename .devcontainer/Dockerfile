@@ -1,4 +1,4 @@
-FROM mcr.microsoft.com/devcontainers/base:dev-ubuntu24.04@sha256:9443bdde3e750d1a97ea7f6dc5ad0a3529111936979f3b188768aad8c4a71847 AS base
+FROM mcr.microsoft.com/devcontainers/base:dev-ubuntu24.04@sha256:3d8b55a2339bbd595356f67704082615df7693ec727ed58d4caceac820ac81a3 AS base
 
 SHELL ["/bin/bash", "-o", "pipefail", "-c"]
 
