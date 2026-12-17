@@ -1,22 +1,5 @@
 {
   "mcpServers": {
-    "serena": {
-      "type": "stdio",
-      "command": "uvx",
-      "args": [
-        "--from",
-        "git+https://github.com/oraios/serena@v1.0.0",
-        "serena",
-        "start-mcp-server",
-        "--open-web-dashboard",
-        "false",
-        "--context",
-        "ide-assistant",
-        "--project",
-        "."
-      ],
-      "env": {}
-    },
     "sequential-thinking": {
       "command": "npx",
       "args": [
