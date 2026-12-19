@@ -91,13 +91,7 @@ export type GetMilestoneByNumber = {
               publishedAt: string | null
               isMinimized: boolean
               minimizedReason: string | null
-              author:
-                | { login: string; url: string; avatarUrl: string }
-                | { login: string; url: string; avatarUrl: string }
-                | { login: string; url: string; avatarUrl: string }
-                | { login: string; url: string; avatarUrl: string }
-                | { login: string; url: string; avatarUrl: string }
-                | null
+              author: { login: string; url: string; avatarUrl: string } | null
             } | null> | null
           }
         } | null> | null
