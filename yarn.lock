@@ -39,64 +39,66 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@atproto/api@npm:0.32.11":
-  version: 0.32.11
-  resolution: "@atproto/api@npm:0.32.11"
+"@atproto/api@npm:0.34.1":
+  version: 0.34.1
+  resolution: "@atproto/api@npm:0.34.1"
   dependencies:
-    "@atproto/common-web": "npm:^0.5.21"
-    "@atproto/lexicon": "npm:^0.7.23"
+    "@atproto/common-web": "npm:^0.5.22"
+    "@atproto/lexicon": "npm:^0.7.24"
     "@atproto/syntax": "npm:^0.8.0"
-    "@atproto/xrpc": "npm:^0.8.22"
+    "@atproto/xrpc": "npm:^0.9.0"
     await-lock: "npm:^3.0.0"
     multiformats: "npm:^13.0.0"
     tlds: "npm:^1.234.0"
     zod: "npm:^3.23.8"
-  checksum: 10c0/b84cdb0b8660d4bf7f6e774a92d75e4a3e2c4ca19898c79f59c14e5a8de7d1572f522caf4e207bc1252610c9f51552bf14a1024133000531318daaf2ad3648ce
+  checksum: 10c0/97d0b56d588270d0b65811b164286944dd2f1b54a80ea1605da392ce1aed135509191a65228f40065d20d0db6a38ab11de7f8cad5fbfbeb7ca7124d2343eecfc
   languageName: node
   linkType: hard
 
-"@atproto/common-web@npm:^0.5.21":
-  version: 0.5.21
-  resolution: "@atproto/common-web@npm:0.5.21"
+"@atproto/common-web@npm:^0.5.22, @atproto/common-web@npm:^0.5.23":
+  version: 0.5.23
+  resolution: "@atproto/common-web@npm:0.5.23"
   dependencies:
-    "@atproto/lex-data": "npm:^0.1.11"
-    "@atproto/lex-json": "npm:^0.1.11"
+    "@atproto/lex-data": "npm:^0.1.13"
+    "@atproto/lex-json": "npm:^0.2.1"
     "@atproto/syntax": "npm:^0.8.0"
     zod: "npm:^3.23.8"
-  checksum: 10c0/c1fa529e6bca989f35c71727115cf5730ce7dc98f2ce2e140b3147479ebda8c9d30ddf9e2c9e3fe95fac7b6f80badd68af217dcc69aaa5d7e3d9f46be8cd0e13
+  checksum: 10c0/22f5478d7b67f264d13d6508fc7b30145c3aae03846930dee5980c3105a1add3adf691c9ff422ca761a97c4fe057ba002c5aea0d32a86fc75619c8f7954a4b4f
   languageName: node
   linkType: hard
 
-"@atproto/lex-data@npm:^0.1.11":
-  version: 0.1.11
-  resolution: "@atproto/lex-data@npm:0.1.11"
+"@atproto/lex-data@npm:^0.1.13":
+  version: 0.1.13
+  resolution: "@atproto/lex-data@npm:0.1.13"
   dependencies:
     multiformats: "npm:^13.0.0"
     tslib: "npm:^2.8.1"
-    unicode-segmenter: "npm:^0.14.0"
-  checksum: 10c0/90955607b7d99dd678310ed5dc007ef1608e4b769dbc54de1207665d7d9682d5bb404db91c52bad67ba74d1c72d0794fb5a0b5a2e7542f620077709de7baa538
+    unicode-segmenter: "npm:^0.17.3"
+  checksum: 10c0/b153a7f0503dea681a1416d917b3892a5a0b085f370ea49bb73470d2e01c648d645013e0b11d004e2ee4e7148a9552039d5d290862939893eeb91363caf890b5
   languageName: node
   linkType: hard
 
-"@atproto/lex-json@npm:^0.1.11":
-  version: 0.1.11
-  resolution: "@atproto/lex-json@npm:0.1.11"
+"@atproto/lex-json@npm:^0.2.1":
+  version: 0.2.1
+  resolution: "@atproto/lex-json@npm:0.2.1"
   dependencies:
-    "@atproto/lex-data": "npm:^0.1.11"
+    "@atproto/lex-data": "npm:^0.1.13"
     tslib: "npm:^2.8.1"
-  checksum: 10c0/b2529a9ab715a5ce6828a2bd456f764056871e1dbcf814e10e19abb99501482a8b16bbb6f0fe29e7a5c3599c2b6f326f4aa146f8b272bc77bcfc06e7365b708d
+  checksum: 10c0/c77c252da233002add11c0152b2276fd2e10f3a36522fb84b3fbd5236a1d616cbe641ab7263dfa370300c6a4ad3795d901f023194552facc1a586eed66b3baa4
   languageName: node
   linkType: hard
 
-"@atproto/lexicon@npm:^0.7.23":
-  version: 0.7.23
-  resolution: "@atproto/lexicon@npm:0.7.23"
+"@atproto/lexicon@npm:^0.7.24, @atproto/lexicon@npm:^0.7.25":
+  version: 0.7.25
+  resolution: "@atproto/lexicon@npm:0.7.25"
   dependencies:
-    "@atproto/common-web": "npm:^0.5.21"
+    "@atproto/common-web": "npm:^0.5.23"
+    "@atproto/lex-data": "npm:^0.1.13"
+    "@atproto/lex-json": "npm:^0.2.1"
     "@atproto/syntax": "npm:^0.8.0"
     multiformats: "npm:^13.0.0"
     zod: "npm:^3.23.8"
-  checksum: 10c0/67555c4cd9955eb2fdec295bca2a31e67646106ec72cf6a4e7f7b4064bf6ef174d49321da1d2446e4f3e2fe75ec0c21383e12ac73dd6dc5363672a2a53b89317
+  checksum: 10c0/92d6f404da85a8dbdd9848005d50acf9cfbfcee176eb6b4d8706fe521909bafa56e638e5e8b2075e4a4822e841d70302f5af8a1e48832e47c84925ea66620803
   languageName: node
   linkType: hard
 
@@ -110,13 +112,13 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@atproto/xrpc@npm:^0.8.22":
-  version: 0.8.22
-  resolution: "@atproto/xrpc@npm:0.8.22"
+"@atproto/xrpc@npm:^0.9.0":
+  version: 0.9.1
+  resolution: "@atproto/xrpc@npm:0.9.1"
   dependencies:
-    "@atproto/lexicon": "npm:^0.7.23"
+    "@atproto/lexicon": "npm:^0.7.25"
     zod: "npm:^3.23.8"
-  checksum: 10c0/749d1433376f482511042a76afef841e9216c12c9d2b8317df730be119e853d614bcf449f2b53370628d1131676fdd4ce6c3fe101c608577f0ecc5377a05666f
+  checksum: 10c0/e301c55b992fdd3aef210fa6510e11e4bd41944549629aa14c1a2e840c57d3c535a533ce0559177c6f632ad9ff4c13a0721d949cfb657e4a8f0ac677ceecbd2a
   languageName: node
   linkType: hard
 
@@ -1484,7 +1486,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@google-cloud/storage@npm:^8.1.0":
+"@google-cloud/storage@npm:^8.4.0":
   version: 8.4.0
   resolution: "@google-cloud/storage@npm:8.4.0"
   dependencies:
@@ -1714,13 +1716,13 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@graphql-codegen/typescript-operations@npm:7.0.3, @graphql-codegen/typescript-operations@npm:^7.0.3":
-  version: 7.0.3
-  resolution: "@graphql-codegen/typescript-operations@npm:7.0.3"
+"@graphql-codegen/typescript-operations@npm:7.0.5, @graphql-codegen/typescript-operations@npm:^7.0.3":
+  version: 7.0.5
+  resolution: "@graphql-codegen/typescript-operations@npm:7.0.5"
   dependencies:
     "@graphql-codegen/plugin-helpers": "npm:^8.0.0"
     "@graphql-codegen/schema-ast": "npm:^7.0.0"
-    "@graphql-codegen/visitor-plugin-common": "npm:^8.0.3"
+    "@graphql-codegen/visitor-plugin-common": "npm:^8.0.5"
     auto-bind: "npm:^5.0.0"
     tslib: "npm:^2.8.0"
   peerDependencies:
@@ -1729,28 +1731,28 @@ __metadata:
   peerDependenciesMeta:
     graphql-sock:
       optional: true
-  checksum: 10c0/0b094bacfa2048a28eeda1a55695768a08a85aeec21e86f1e0e70a88e9df278eaff02d6386a3cf68ffc0f14482035e81fec17d956d11882f73c9b85efbb0f443
+  checksum: 10c0/3332f09fc909beee716befb9b58d68e9b4b47256c4f718697cbca0fb344eacca7cb0acbc431a2e6bd58a9b75e5f2f8ec2e6fea1ae56ca114afe1f3d38765b738
   languageName: node
   linkType: hard
 
-"@graphql-codegen/typescript@npm:7.0.1, @graphql-codegen/typescript@npm:^7.0.1":
-  version: 7.0.1
-  resolution: "@graphql-codegen/typescript@npm:7.0.1"
+"@graphql-codegen/typescript@npm:7.0.2, @graphql-codegen/typescript@npm:^7.0.1":
+  version: 7.0.2
+  resolution: "@graphql-codegen/typescript@npm:7.0.2"
   dependencies:
     "@graphql-codegen/plugin-helpers": "npm:^8.0.0"
     "@graphql-codegen/schema-ast": "npm:^7.0.0"
-    "@graphql-codegen/visitor-plugin-common": "npm:^8.0.1"
+    "@graphql-codegen/visitor-plugin-common": "npm:^8.0.5"
     auto-bind: "npm:^5.0.0"
     tslib: "npm:~2.8.0"
   peerDependencies:
     graphql: ^16.0.0 || ^17.0.0
-  checksum: 10c0/062cb15002068aef6acb5197e1a39a0473c714692ff1b9bc5933f428abd0c01f4bc8348540e3fd97dea705a1df7b4aa38a8406387c80f9199477e5b86061f0d5
+  checksum: 10c0/c52b8d54477f3cd61f6a8deb587e0307a42e93d2d0283704fd57398cf93171e404e61d85ceebc2018c2f4591d50e5ea24402c040e5d66f98a15be45ff889bece
   languageName: node
   linkType: hard
 
-"@graphql-codegen/visitor-plugin-common@npm:^8.0.0, @graphql-codegen/visitor-plugin-common@npm:^8.0.1, @graphql-codegen/visitor-plugin-common@npm:^8.0.3":
-  version: 8.0.3
-  resolution: "@graphql-codegen/visitor-plugin-common@npm:8.0.3"
+"@graphql-codegen/visitor-plugin-common@npm:^8.0.0, @graphql-codegen/visitor-plugin-common@npm:^8.0.3, @graphql-codegen/visitor-plugin-common@npm:^8.0.5":
+  version: 8.0.5
+  resolution: "@graphql-codegen/visitor-plugin-common@npm:8.0.5"
   dependencies:
     "@graphql-codegen/plugin-helpers": "npm:^8.0.0"
     "@graphql-tools/optimize": "npm:^3.0.0"
@@ -1764,7 +1766,7 @@ __metadata:
     tslib: "npm:^2.8.0"
   peerDependencies:
     graphql: ^16.0.0 || ^17.0.0
-  checksum: 10c0/28e09d62dd34fb6e769fcb3b4a83631c74dd00ae9a0d4af1942549c6ea25c99c56dcd6488d64d4d8f1c079c333cfd522e8fa2464a1e0d49560e7ef27e63a9cef
+  checksum: 10c0/4468c842a5f9d5b830a795087f3c048b5944247ab6b208c0901b84f7c1f287189f6bf7eaeb636885682fe673c511963da9ee910ef25f34e63aecf4104ff3634f
   languageName: node
   linkType: hard
 
@@ -2474,10 +2476,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@isaacs/nonrecursive-glob-match@npm:^1.1.0":
-  version: 1.1.0
-  resolution: "@isaacs/nonrecursive-glob-match@npm:1.1.0"
-  checksum: 10c0/89f8535f3d8147649360de992f58fba2b0e97b687e18cdc16c5b34a6c52afff4f474d05c5a0b6411708614f368cf19c41b037d3a1c6c6821e02aee967d888e98
+"@isaacs/nonrecursive-glob-match@npm:^1.1.8":
+  version: 1.1.8
+  resolution: "@isaacs/nonrecursive-glob-match@npm:1.1.8"
+  checksum: 10c0/23c34b91908ec492cc9f30f2bf64975aabca047d793b619640775d419c7463dbe476ecf5310e9d1a7fc8842c9623510c84899c677254f155e024875869472b7d
   languageName: node
   linkType: hard
 
@@ -5058,7 +5060,7 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "androiddagashi.github.io@workspace:."
   dependencies:
-    prettier: "npm:3.10.1"
+    prettier: "npm:3.10.3"
   languageName: unknown
   linkType: soft
 
@@ -5156,7 +5158,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"argparse@npm:^3.0.3":
+"argparse@npm:^3.0.4":
   version: 3.0.4
   resolution: "argparse@npm:3.0.4"
   checksum: 10c0/845346e39e677b46f8558cece7c8dad1f7045f8b86af33356d8565b26a16940bf770a14a51d6da40ce76554a141e0e95b514d055d1da17a2f1b42df7d523fa0f
@@ -7108,15 +7110,15 @@ __metadata:
   languageName: node
   linkType: hard
 
-"firebase-admin@npm:14.5.1":
-  version: 14.5.1
-  resolution: "firebase-admin@npm:14.5.1"
+"firebase-admin@npm:14.7.0":
+  version: 14.7.0
+  resolution: "firebase-admin@npm:14.7.0"
   dependencies:
     "@fastify/busboy": "npm:^3.0.0"
     "@firebase/database-compat": "npm:^2.1.4"
     "@firebase/database-types": "npm:^1.0.20"
     "@google-cloud/firestore": "npm:^9.1.0"
-    "@google-cloud/storage": "npm:^8.1.0"
+    "@google-cloud/storage": "npm:^8.4.0"
     fast-deep-equal: "npm:^3.1.1"
     google-auth-library: "npm:^11.1.0"
     jsonwebtoken: "npm:^9.0.0"
@@ -7126,7 +7128,7 @@ __metadata:
       optional: true
     "@google-cloud/storage":
       optional: true
-  checksum: 10c0/05517b547907d90716393c8f2b24d2689172767aaedc2a596ba43d5078816d386741bcc165a76882ae6822b61b05203199aa4d0e376770b3464814edab0b7976
+  checksum: 10c0/0ecd90dcdad1a7b391b6ea549fb61fcda01d20f919c9d6ca27f6ea8bd732e6891b99d4af6bed54e23a07556061680d4678c294f7d01f20286c209bff7e68fe76
   languageName: node
   linkType: hard
 
@@ -7356,7 +7358,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"glob@npm:^14.0.3, glob@npm:^14.0.6":
+"glob@npm:^14.0.6":
   version: 14.0.7
   resolution: "glob@npm:14.0.7"
   dependencies:
@@ -7364,6 +7366,16 @@ __metadata:
     minipass: "npm:^7.1.3"
     path-scurry: "npm:^3.0.0"
   checksum: 10c0/fc95b248627a46b1f142a82f1b95c23a3b38be60ffe788a8c08aa6b34edb730660b023df50e759d932a99970a70fe6546beb2ebd603e1d4daf2cfe36887474e9
+  languageName: node
+  linkType: hard
+
+"glob@npm:^15.0.3":
+  version: 15.0.8
+  resolution: "glob@npm:15.0.8"
+  dependencies:
+    minimatch: "npm:^11.0.16"
+    path-scurry: "npm:^4.1.2"
+  checksum: 10c0/18d684984993b86d15595f62cd34734d144fe0a7e0b1671f7c54dc5a9a7213486d2610da65d8ff6c844329b3b0e47fbae9c42a7767de26ddac1b6865c863fb8f
   languageName: node
   linkType: hard
 
@@ -8426,12 +8438,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"linkify-it@npm:^6.1.0":
-  version: 6.1.0
-  resolution: "linkify-it@npm:6.1.0"
+"linkify-it@npm:^6.1.2":
+  version: 6.1.2
+  resolution: "linkify-it@npm:6.1.2"
   dependencies:
     uc.micro: "npm:^3.0.0"
-  checksum: 10c0/9b2b25244088dc345698fae7d3801c505f001dd0fa052298236bbc49f34e9c744ea73b53801635909a6a411e3b046074b13047aba47b72e26922114a89fea691
+  checksum: 10c0/eb2eba1630d2b514c8e7fa3093f5501c93fea5c948318f5e335bc1c8003d114765a0090d1f69f485e4f286c1ea53b801786ccbbd3501521125875c16a6138a3e
   languageName: node
   linkType: hard
 
@@ -8720,19 +8732,19 @@ __metadata:
   languageName: node
   linkType: hard
 
-"markdown-it@npm:15.0.3":
-  version: 15.0.3
-  resolution: "markdown-it@npm:15.0.3"
+"markdown-it@npm:15.1.0":
+  version: 15.1.0
+  resolution: "markdown-it@npm:15.1.0"
   dependencies:
-    argparse: "npm:^3.0.3"
+    argparse: "npm:^3.0.4"
     entities: "npm:^8.1.0"
-    linkify-it: "npm:^6.1.0"
+    linkify-it: "npm:^6.1.2"
     mdurl: "npm:^2.1.0"
     punycode.js: "npm:^2.3.1"
     uc.micro: "npm:^3.0.0"
   bin:
     markdown-it: bin/markdown-it.mjs
-  checksum: 10c0/49e23f7c3b66bceaf4f411854db971eb103db16bdff5643861d5effd2f9b41b64fdeb1d9c43052d3cc7506df4f32ee58d6d5b21631a9abbe53de3c0e30480fd2
+  checksum: 10c0/20a0fdb8e24bdafa29ee40a5a3388d3267273b4c99fcb496c9d27baaa27d7bf6d1d16487fb8fffe18e102d39fe5a5889579d8931a9a6383fbe41e1e0ce833eda
   languageName: node
   linkType: hard
 
@@ -8859,13 +8871,13 @@ __metadata:
   languageName: node
   linkType: hard
 
-"minimatch@npm:^11.0.1, minimatch@npm:^11.0.5, minimatch@npm:^9.0.3 || ^10.1.2 || ^11.0.1":
-  version: 11.0.10
-  resolution: "minimatch@npm:11.0.10"
+"minimatch@npm:^11.0.1, minimatch@npm:^11.0.16, minimatch@npm:^11.0.5, minimatch@npm:^9.0.3 || ^10.1.2 || ^11.0.1":
+  version: 11.0.17
+  resolution: "minimatch@npm:11.0.17"
   dependencies:
-    "@isaacs/nonrecursive-glob-match": "npm:^1.1.0"
+    "@isaacs/nonrecursive-glob-match": "npm:^1.1.8"
     brace-expansion: "npm:^5.0.12"
-  checksum: 10c0/076259fbe3668047a9ca9ac46aac1eccf3cf2e2ffa6df3ff1fab0f0d628cd197b5d30576639b7e3c7e99a1966a5a5eb6eb5260108f76877c1a73339eabf7c70c
+  checksum: 10c0/207e4265aa18f6ef53f8bcac8b6b08ea6e22d0c8db48045f6258b29981cd5faa53e21aadd23650832a1ff2ce6e5d698401a3c71a85cf3e0cfa7e727cde08774d
   languageName: node
   linkType: hard
 
@@ -9687,6 +9699,13 @@ __metadata:
   languageName: node
   linkType: hard
 
+"path-scurry@npm:^4.1.2":
+  version: 4.1.3
+  resolution: "path-scurry@npm:4.1.3"
+  checksum: 10c0/2f3edd01caa7d875adcd38bfbff75ec996ca63e9a8b4e1e75c364fcf960c414f1d1e8945cbd3d0214680485135b8e3fbbb6bb829da9a7e4117284fcd8b200668
+  languageName: node
+  linkType: hard
+
 "path-type@npm:^4.0.0":
   version: 4.0.0
   resolution: "path-type@npm:4.0.0"
@@ -9835,12 +9854,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"prettier@npm:3.10.1":
-  version: 3.10.1
-  resolution: "prettier@npm:3.10.1"
+"prettier@npm:3.10.3":
+  version: 3.10.3
+  resolution: "prettier@npm:3.10.3"
   bin:
     prettier: bin/prettier.cjs
-  checksum: 10c0/e8c03ea575a30e15afa75a3700e94609050502980d7c906374aea4cf623eef4dce0816100126207e675cc1ed54b7dfce60f02dbee8d61ec27dc69ce5df6c3723
+  checksum: 10c0/28437b5b3df06d93413e9e058a831896d1489eb685007ce88305a859127ec756ca59d7a50869b4165b01b7f0d18c334d24976848c2f1a63259b2b94db83fa471
   languageName: node
   linkType: hard
 
@@ -10191,15 +10210,15 @@ __metadata:
   languageName: node
   linkType: hard
 
-"rimraf@npm:6.1.4":
-  version: 6.1.4
-  resolution: "rimraf@npm:6.1.4"
+"rimraf@npm:6.1.5":
+  version: 6.1.5
+  resolution: "rimraf@npm:6.1.5"
   dependencies:
-    glob: "npm:^14.0.3"
+    glob: "npm:^15.0.3"
     package-json-from-dist: "npm:^1.0.1"
   bin:
     rimraf: dist/esm/bin.mjs
-  checksum: 10c0/ccad0545c95a76aebe3b1120bc87b2fbc724c81ead08986dce56f28b6579db50a17b557dc813ed2e0f69915e6c2bbf667d294fec8215fc41902d0edd10ad6fbf
+  checksum: 10c0/fdc2cc99c629cb195bbc098f920e608394d37663bddca4100a3b3b6e2be4b838b8711a40433d8f0cf3243d0bcbfbc55d5815ef27082535029c71680292afdf3b
   languageName: node
   linkType: hard
 
@@ -10599,15 +10618,15 @@ __metadata:
     "@graphql-codegen/cli": "npm:8.0.0"
     "@graphql-codegen/introspection": "npm:7.0.0"
     "@graphql-codegen/near-operation-file-preset": "npm:6.0.2"
-    "@graphql-codegen/typescript": "npm:7.0.1"
+    "@graphql-codegen/typescript": "npm:7.0.2"
     "@graphql-codegen/typescript-document-nodes": "npm:7.0.0"
-    "@graphql-codegen/typescript-operations": "npm:7.0.3"
+    "@graphql-codegen/typescript-operations": "npm:7.0.5"
     "@octokit/graphql": "npm:9.0.6"
     "@types/node": "npm:26.6.12"
     graphql: "npm:16.15.0"
     site-common: "npm:1.0.0"
     site-types: "npm:1.0.0"
-    tsx: "npm:4.23.15"
+    tsx: "npm:4.23.16"
     typescript: "npm:6.0.3"
   languageName: unknown
   linkType: soft
@@ -10619,12 +10638,12 @@ __metadata:
     "@types/fs-extra": "npm:11.0.4"
     "@types/node": "npm:26.6.12"
     fs-extra: "npm:11.4.1"
-    rimraf: "npm:6.1.4"
+    rimraf: "npm:6.1.5"
     site-api-github: "npm:1.0.0"
     site-common: "npm:1.0.0"
     site-config: "npm:1.0.0"
     site-types: "npm:1.0.0"
-    tsx: "npm:4.23.15"
+    tsx: "npm:4.23.16"
     typescript: "npm:6.0.3"
   languageName: unknown
   linkType: soft
@@ -10654,11 +10673,11 @@ __metadata:
   dependencies:
     "@types/node": "npm:26.6.12"
     feed: "patch:feed@npm%3A5.2.0#~/.yarn/patches/feed-npm-5.2.0-a770610f78.patch"
-    markdown-it: "npm:15.0.3"
+    markdown-it: "npm:15.1.0"
     site-common: "npm:1.0.0"
     site-config: "npm:1.0.0"
     site-types: "npm:1.0.0"
-    tsx: "npm:4.23.15"
+    tsx: "npm:4.23.16"
     typescript: "npm:6.0.3"
   languageName: unknown
   linkType: soft
@@ -10685,7 +10704,7 @@ __metadata:
     eslint: "npm:10.16.0"
     iconify-icon: "npm:3.0.5"
     lodash.flatmap: "npm:4.5.0"
-    markdown-it: "npm:15.0.3"
+    markdown-it: "npm:15.1.0"
     modern-normalize: "npm:3.0.1"
     nuxt: "npm:4.7.1"
     pinia: "npm:4.1.0"
@@ -10736,15 +10755,15 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "sns-updater@workspace:packages/sns-updater"
   dependencies:
-    "@atproto/api": "npm:0.32.11"
+    "@atproto/api": "npm:0.34.1"
     "@types/node": "npm:26.6.12"
     "@types/oauth": "npm:0.9.6"
-    firebase-admin: "npm:14.5.1"
+    firebase-admin: "npm:14.7.0"
     oauth: "npm:0.10.2"
     site-common: "npm:^1.0.0"
     site-config: "npm:^1.0.0"
     site-types: "npm:^1.0.0"
-    tsx: "npm:4.23.15"
+    tsx: "npm:4.23.16"
     typescript: "npm:6.0.3"
   languageName: unknown
   linkType: soft
@@ -11243,9 +11262,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"tsx@npm:4.23.15":
-  version: 4.23.15
-  resolution: "tsx@npm:4.23.15"
+"tsx@npm:4.23.16":
+  version: 4.23.16
+  resolution: "tsx@npm:4.23.16"
   dependencies:
     esbuild: "npm:~0.28.0"
     fsevents: "npm:~2.3.3"
@@ -11254,7 +11273,7 @@ __metadata:
       optional: true
   bin:
     tsx: dist/cli.mjs
-  checksum: 10c0/3c5fc53e578da87d3a63565286b1ecbb0e01b9bb646daec1957294ef890d14f22cc67bb4b09b5daffab0e7ce0217b1e7645393feb0f524b1ddf26ae9595d7e75
+  checksum: 10c0/6ed1322e3ddcf7bbed66c8a70ae80fb7408a70611ac2b92211b6de0e23fc1c4baed1c82af5aac8b88541faa0a4961bd51c6b57582d6dac65e9c40cfe5a8fdfad
   languageName: node
   linkType: hard
 
@@ -11444,10 +11463,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"unicode-segmenter@npm:^0.14.0":
-  version: 0.14.5
-  resolution: "unicode-segmenter@npm:0.14.5"
-  checksum: 10c0/a6bbae348378752cb5b6664a47918c9fd3900f1cc2a0fcf6f50a2e31f189a3f4dd80b48ea129d74d1979d8d8d446b592848900ef2d34578654bba543c185303a
+"unicode-segmenter@npm:^0.17.3":
+  version: 0.17.3
+  resolution: "unicode-segmenter@npm:0.17.3"
+  checksum: 10c0/4f960da725c953f706d17b556397d9c8226abf6590425fa43aed5ecfab64d795db87fb0cb086d73dbd80149e3cf33df439a9640fe88e6bac56261a8c938f832f
   languageName: node
   linkType: hard
 
