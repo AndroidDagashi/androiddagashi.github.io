@@ -13,13 +13,7 @@ export type IssueCommentResponse = {
   publishedAt: string | null
   isMinimized: boolean
   minimizedReason: string | null
-  author:
-    | { login: string; url: string; avatarUrl: string }
-    | { login: string; url: string; avatarUrl: string }
-    | { login: string; url: string; avatarUrl: string }
-    | { login: string; url: string; avatarUrl: string }
-    | { login: string; url: string; avatarUrl: string }
-    | null
+  author: { login: string; url: string; avatarUrl: string } | null
 }
 
 export const IssueCommentResponse = new TypedDocumentString(
