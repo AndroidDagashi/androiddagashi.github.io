@@ -1,0 +1,272 @@
+{
+  "id": "MI_kwDOB4jhdM4BOL5R",
+  "number": 458,
+  "url": "https://github.com/AndroidDagashi/AndroidDagashi/milestone/458",
+  "title": "458 2026-12-20",
+  "closedAt": "2026-12-20T11:25:04Z",
+  "description": "ARTのGCが時間ベースに, Compose Styles API再設計, Gradle 9.10にXDL, Biometric 1.4.0, Android CLI新機能, 食べログのAndroid 17対応, など",
+  "issues": {
+    "totalCount": 10,
+    "pageInfo": {
+      "startCursor": "Y3Vyc29yOnYyOpLPf________5vPAAAAAalTaCE=",
+      "endCursor": "Y3Vyc29yOnYyOpLPf________BfPAAAAAalU2mI=",
+      "hasPreviousPage": false,
+      "hasNextPage": false
+    },
+    "nodes": [
+      {
+        "url": "https://github.com/AndroidDagashi/AndroidDagashi/issues/4026",
+        "title": "ARTのGC起動が時間ベースに、Android 18から全アプリで既定有効",
+        "body": "ARTのGC起動条件が、ヒープ使用率ベースから、GCのCPU時間と回収されていないメモリのバランスを取る時間ベースに変わります。Android 17ではメーカーの任意（Pixelは有効）、Android 18以降はtargetSdkに関係なく既定で有効になる予定です。System.gc()の呼び出しや、Runtime.totalMemory() / freeMemory()でGCを予測する処理は見直しが推奨されています。\n\nhttps://developer.android.com/blog/posts/time-based-garbage-collection-triggering",
+        "labels": {
+          "nodes": []
+        },
+        "comments": {
+          "totalCount": 0,
+          "pageInfo": {
+            "startCursor": null,
+            "endCursor": null,
+            "hasPreviousPage": false,
+            "hasNextPage": false
+          },
+          "nodes": []
+        }
+      },
+      {
+        "url": "https://github.com/AndroidDagashi/AndroidDagashi/issues/4027",
+        "title": "Compose Styles APIが再設計へ、初期ドキュメントは一時取り下げ",
+        "body": "Google I/OでプレビューされたComposeのStyles APIが、フィードバックを受けて再設計されます。スタイル可能なプロパティの定義がfoundation層からデザインシステム層（Materialや独自のデザインシステム）に移り、初期のドキュメントとスキルは一時的に取り下げられました。Compose 1.13でも@Experimentalのままです。\n\nhttps://developer.android.com/develop/ui/compose/styles/styles-update\nhttps://www.reddit.com/r/androiddev/comments/1yoson4/google_pulled_the_compose_styles_docs_and_the_api/",
+        "labels": {
+          "nodes": [
+            {
+              "name": "reddit",
+              "description": "",
+              "color": "d93f0b"
+            },
+            {
+              "name": "Jetpack Compose",
+              "description": "",
+              "color": "006b75"
+            }
+          ]
+        },
+        "comments": {
+          "totalCount": 0,
+          "pageInfo": {
+            "startCursor": null,
+            "endCursor": null,
+            "hasPreviousPage": false,
+            "hasNextPage": false
+          },
+          "nodes": []
+        }
+      },
+      {
+        "url": "https://github.com/AndroidDagashi/AndroidDagashi/issues/4028",
+        "title": "Declarative Gradleの新言語XDL、Gradle 9.10で実験的に導入",
+        "body": "Declarative Gradleの基盤となる言語XDL（eXtensible Data Language）が、Gradle 9.10に実験的機能として入ります。8,190プロジェクトのテストビルドでは、初回の構成がKotlin DSLの6分42秒に対し30.6秒でした。Gradle 10.0で従来のDCLは削除され、Android向けの宣言的プラグインは2027年に予定されています。\n\nhttps://blog.gradle.org/declarative-gradle-xdl\nhttps://www.reddit.com/r/androiddev/comments/1ynb10b/xdl_aka_declarative_gradle_is_now_experimental_in/",
+        "labels": {
+          "nodes": [
+            {
+              "name": "reddit",
+              "description": "",
+              "color": "d93f0b"
+            }
+          ]
+        },
+        "comments": {
+          "totalCount": 0,
+          "pageInfo": {
+            "startCursor": null,
+            "endCursor": null,
+            "hasPreviousPage": false,
+            "hasNextPage": false
+          },
+          "nodes": []
+        }
+      },
+      {
+        "url": "https://github.com/AndroidDagashi/AndroidDagashi/issues/4029",
+        "title": "Gradle 9.xでKotlin DSLはどれだけ速くなったか",
+        "body": "Gradle 8.14と9.10を比べ、Kotlin DSLスクリプトの性能改善を計測した記事です。K2コンパイラへの移行や、Build Tools APIによるインクリメンタルなスクリプトコンパイルなどが効いています。500プロジェクトのAndroidビルドでは、ビルドロジックのABI変更後が77.1秒から40.4秒に短縮され、Isolated Projectsを併用するとAndroid Studioのsyncは75.3%速くなりました。\n\nhttps://blog.gradle.org/what-gradle-9x-did-for-the-kotlin-dsl",
+        "labels": {
+          "nodes": [
+            {
+              "name": "Kotlin",
+              "description": "",
+              "color": "EC953C"
+            }
+          ]
+        },
+        "comments": {
+          "totalCount": 0,
+          "pageInfo": {
+            "startCursor": null,
+            "endCursor": null,
+            "hasPreviousPage": false,
+            "hasNextPage": false
+          },
+          "nodes": []
+        }
+      },
+      {
+        "url": "https://github.com/AndroidDagashi/AndroidDagashi/issues/4030",
+        "title": "AndroidX Biometric 1.4.0、Compose向けのbiometric-composeが登場",
+        "body": "AndroidX Biometric 1.4.0と、新しいbiometric-compose 1.4.0がリリースされました。FragmentActivityが不要になり、任意のComposableやComponentActivityから認証を起動でき、結果はSuccess / Error / CustomFallbackSelectedのいずれか1つで返ります。既存のBiometricPromptと併用でき、biometric-ktxは不要になりました。\n\nhttps://developer.android.com/blog/posts/androidx-biometric-libraries-jetpack-compose-android",
+        "labels": {
+          "nodes": [
+            {
+              "name": "Jetpack Compose",
+              "description": "",
+              "color": "006b75"
+            },
+            {
+              "name": "security",
+              "description": "",
+              "color": "2d754b"
+            }
+          ]
+        },
+        "comments": {
+          "totalCount": 0,
+          "pageInfo": {
+            "startCursor": null,
+            "endCursor": null,
+            "hasPreviousPage": false,
+            "hasNextPage": false
+          },
+          "nodes": []
+        }
+      },
+      {
+        "url": "https://github.com/AndroidDagashi/AndroidDagashi/issues/4031",
+        "title": "KMP・React Native・Flutterのリリースビルドを実機でベンチマーク",
+        "body": "同じ小規模アプリをKMP + Compose、React Native（Bare / Expo）、Flutterで実装し、Pixel 6とiPhone 17 Proでリリースビルドを計測した投稿です。AndroidではAPKサイズがKMPの1.26MBに対して他は約16〜22MB、RAMはKMPが53.6MB、Flutterが133.5MBでした。React Nativeは静止画面でもCPUを6〜7%使っていたとのことです。\n\nhttps://www.reddit.com/r/androiddev/comments/1ynxz8h/benchmarked_kmp_react_native_bare_expo_and/\nhttps://github.com/dunca/mobile-stack-benchmark",
+        "labels": {
+          "nodes": [
+            {
+              "name": "reddit",
+              "description": "",
+              "color": "d93f0b"
+            },
+            {
+              "name": "Flutter",
+              "description": "",
+              "color": "1591E5"
+            },
+            {
+              "name": "React Native",
+              "description": "",
+              "color": "38D9FA"
+            },
+            {
+              "name": "X-Plat",
+              "description": "",
+              "color": "efd4a0"
+            }
+          ]
+        },
+        "comments": {
+          "totalCount": 0,
+          "pageInfo": {
+            "startCursor": null,
+            "endCursor": null,
+            "hasPreviousPage": false,
+            "hasNextPage": false
+          },
+          "nodes": []
+        }
+      },
+      {
+        "url": "https://github.com/AndroidDagashi/AndroidDagashi/issues/4032",
+        "title": "食べログAndroidアプリのAndroid 17（APIレベル37）対応",
+        "body": "食べログAndroidアプリをtargetSdk 37に対応させた記録です。大画面で向きやリサイズの制限をオプトアウトできなくなるため、写真グリッドやタブ、ボトムシートをTier 3（Adaptive ready）相当に直しています。あわせてAGP 9.2.1 / Gradle 9.4.1に更新し、R8によるenum名の難読化やParcelableのクラッシュに対処した結果、非圧縮DEXは48.4MBから19.6MBになりました。\n\nhttps://tech-blog.tabelog.com/entry/advent-calendar-20261214",
+        "labels": {
+          "nodes": []
+        },
+        "comments": {
+          "totalCount": 0,
+          "pageInfo": {
+            "startCursor": null,
+            "endCursor": null,
+            "hasPreviousPage": false,
+            "hasNextPage": false
+          },
+          "nodes": []
+        }
+      },
+      {
+        "url": "https://github.com/AndroidDagashi/AndroidDagashi/issues/4033",
+        "title": "ウィジェットのリニューアルで遭遇したGlanceのサイズ選択の問題",
+        "body": "TimeTreeがウィジェットをリニューアルした際、一部のホームアプリで大きく配置しても月表示に切り替わらない問題に遭遇しました。ホームアプリが実際より大きい高さ（実寸528.36dpに対し566.76dp）を通知するため、GlanceのExactモードの候補がどれも収まらず、面積最小の候補が選ばれていました。該当するホームアプリに限りSizeMode.Responsiveに切り替えて対処しています。\n\nhttps://zenn.dev/timetree/articles/272f2d661af9fe",
+        "labels": {
+          "nodes": [
+            {
+              "name": "Jetpack Compose",
+              "description": "",
+              "color": "006b75"
+            }
+          ]
+        },
+        "comments": {
+          "totalCount": 0,
+          "pageInfo": {
+            "startCursor": null,
+            "endCursor": null,
+            "hasPreviousPage": false,
+            "hasNextPage": false
+          },
+          "nodes": []
+        }
+      },
+      {
+        "url": "https://github.com/AndroidDagashi/AndroidDagashi/issues/4034",
+        "title": "Androidアプリのリリースを週1回から週2回にするために取り組んだこと",
+        "body": "タイミーのAndroidアプリが、リリースを週1回から週2回（月・木）に増やした取り組みです。同期のQA会をやめてQA項目をPR内で完結させ、不具合はロールバックせず次のリリースで直す方針とし、GitHub ActionsとMagicPodのE2Eでリリース作業を自動化しました。変更のリードタイムは平均約112時間から約53時間に短縮されています。\n\nhttps://tech.timee.co.jp/entry/2026/12/14/100000",
+        "labels": {
+          "nodes": [
+            {
+              "name": "CI/CD",
+              "description": "Continuous Integration/Deployment",
+              "color": "006b75"
+            }
+          ]
+        },
+        "comments": {
+          "totalCount": 0,
+          "pageInfo": {
+            "startCursor": null,
+            "endCursor": null,
+            "hasPreviousPage": false,
+            "hasNextPage": false
+          },
+          "nodes": []
+        }
+      },
+      {
+        "url": "https://github.com/AndroidDagashi/AndroidDagashi/issues/4035",
+        "title": "Android CLIとスキルの新機能：Compose Preview、Crashlyticsシグナル、プロファイリング、40以上のスキル",
+        "body": "Android CLIのアップデートで、エミュレータやIDEなしでCompose PreviewをPNGにレンダリングする`android preview`、Crashlyticsの上位クラッシュやANRを調べる`android signals`、システムトレースやヒープダンプを取る`android profiler`などが追加されました。座標ではなくアクセシビリティのセレクタでUIを操作する`android input`もあります。スキルは20分野で40以上になり、Play Policy InsightsやCompose Performanceなどが加わりました。\n\nhttps://developer.android.com/blog/posts/android-cli-skills-compose-previews-crashlytics-profiling",
+        "labels": {
+          "nodes": [
+            {
+              "name": "AI",
+              "description": "",
+              "color": "fe6d43"
+            }
+          ]
+        },
+        "comments": {
+          "totalCount": 0,
+          "pageInfo": {
+            "startCursor": null,
+            "endCursor": null,
+            "hasPreviousPage": false,
+            "hasNextPage": false
+          },
+          "nodes": []
+        }
+      }
+    ]
+  }
+}
