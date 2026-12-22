@@ -39,23 +39,23 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@atproto/api@npm:0.34.1":
-  version: 0.34.1
-  resolution: "@atproto/api@npm:0.34.1"
+"@atproto/api@npm:0.34.2":
+  version: 0.34.2
+  resolution: "@atproto/api@npm:0.34.2"
   dependencies:
-    "@atproto/common-web": "npm:^0.5.22"
-    "@atproto/lexicon": "npm:^0.7.24"
+    "@atproto/common-web": "npm:^0.5.23"
+    "@atproto/lexicon": "npm:^0.7.25"
     "@atproto/syntax": "npm:^0.8.0"
-    "@atproto/xrpc": "npm:^0.9.0"
+    "@atproto/xrpc": "npm:^0.9.1"
     await-lock: "npm:^3.0.0"
     multiformats: "npm:^13.0.0"
     tlds: "npm:^1.234.0"
     zod: "npm:^3.23.8"
-  checksum: 10c0/97d0b56d588270d0b65811b164286944dd2f1b54a80ea1605da392ce1aed135509191a65228f40065d20d0db6a38ab11de7f8cad5fbfbeb7ca7124d2343eecfc
+  checksum: 10c0/ce954e5c45f5a2dc676df2c7d6e1b24e53f22d4aaf571673c5df03c826638dc6a5836afe1a8a80d6e3c764ac1c1e91fbed802087199e59ec814316df778e5367
   languageName: node
   linkType: hard
 
-"@atproto/common-web@npm:^0.5.22, @atproto/common-web@npm:^0.5.23":
+"@atproto/common-web@npm:^0.5.23":
   version: 0.5.23
   resolution: "@atproto/common-web@npm:0.5.23"
   dependencies:
@@ -88,7 +88,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@atproto/lexicon@npm:^0.7.24, @atproto/lexicon@npm:^0.7.25":
+"@atproto/lexicon@npm:^0.7.25":
   version: 0.7.25
   resolution: "@atproto/lexicon@npm:0.7.25"
   dependencies:
@@ -112,7 +112,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@atproto/xrpc@npm:^0.9.0":
+"@atproto/xrpc@npm:^0.9.1":
   version: 0.9.1
   resolution: "@atproto/xrpc@npm:0.9.1"
   dependencies:
@@ -8875,9 +8875,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"markdown-it@npm:15.1.0":
-  version: 15.1.0
-  resolution: "markdown-it@npm:15.1.0"
+"markdown-it@npm:15.1.1":
+  version: 15.1.1
+  resolution: "markdown-it@npm:15.1.1"
   dependencies:
     argparse: "npm:^3.0.4"
     entities: "npm:^8.1.0"
@@ -8887,7 +8887,7 @@ __metadata:
     uc.micro: "npm:^3.0.0"
   bin:
     markdown-it: bin/markdown-it.mjs
-  checksum: 10c0/20a0fdb8e24bdafa29ee40a5a3388d3267273b4c99fcb496c9d27baaa27d7bf6d1d16487fb8fffe18e102d39fe5a5889579d8931a9a6383fbe41e1e0ce833eda
+  checksum: 10c0/6abfd7ebec6a09b2ee5bc8596d9de27c8824fb7e97b610fdfd69e7f6de294b167538b3a4a826b503785da222fb19b4d477c1d058a49bca49020b024ddd427f88
   languageName: node
   linkType: hard
 
@@ -10877,7 +10877,7 @@ __metadata:
   dependencies:
     "@types/node": "npm:26.6.12"
     feed: "patch:feed@npm%3A5.2.0#~/.yarn/patches/feed-npm-5.2.0-a770610f78.patch"
-    markdown-it: "npm:15.1.0"
+    markdown-it: "npm:15.1.1"
     site-common: "npm:1.0.0"
     site-config: "npm:1.0.0"
     site-types: "npm:1.0.0"
@@ -10908,7 +10908,7 @@ __metadata:
     eslint: "npm:10.17.0"
     iconify-icon: "npm:3.0.5"
     lodash.flatmap: "npm:4.5.0"
-    markdown-it: "npm:15.1.0"
+    markdown-it: "npm:15.1.1"
     modern-normalize: "npm:3.0.1"
     nuxt: "npm:4.7.1"
     pinia: "npm:4.1.1"
@@ -10959,7 +10959,7 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "sns-updater@workspace:packages/sns-updater"
   dependencies:
-    "@atproto/api": "npm:0.34.1"
+    "@atproto/api": "npm:0.34.2"
     "@types/node": "npm:26.6.12"
     "@types/oauth": "npm:0.9.6"
     firebase-admin: "npm:14.7.0"
