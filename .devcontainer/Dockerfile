@@ -1,4 +1,4 @@
-FROM mcr.microsoft.com/devcontainers/base:dev-ubuntu24.04@sha256:3d8b55a2339bbd595356f67704082615df7693ec727ed58d4caceac820ac81a3 AS base
+FROM mcr.microsoft.com/devcontainers/base:dev-ubuntu24.04@sha256:36f52f48009e7a45755866c9f9551046fa6d07f77362ad7c84354acea3451cbb AS base
 
 SHELL ["/bin/bash", "-o", "pipefail", "-c"]
 
@@ -55,7 +55,7 @@ RUN --mount=type=cache,target=/var/cache/apt,sharing=locked \
   ${USER_LOCAL}/bash_completion.d \
   ${USER_CONFIG}/.ssh \
   ${USER_CONFIG}/aqua \
-  $(USER_CONFIG)/gh \
+  ${USER_CONFIG}/gh \
   ${USER_CONFIG}/claude \
   ${USER_HOME}/.claude \
   ${USER_HOME}/.codex \
