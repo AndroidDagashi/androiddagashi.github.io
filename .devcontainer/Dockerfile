@@ -55,7 +55,7 @@ RUN --mount=type=cache,target=/var/cache/apt,sharing=locked \
   ${USER_LOCAL}/bash_completion.d \
   ${USER_CONFIG}/.ssh \
   ${USER_CONFIG}/aqua \
-  $(USER_CONFIG)/gh \
+  ${USER_CONFIG}/gh \
   ${USER_CONFIG}/claude \
   ${USER_HOME}/.claude \
   ${USER_HOME}/.codex \
