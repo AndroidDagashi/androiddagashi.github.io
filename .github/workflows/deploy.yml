@@ -5,6 +5,12 @@ on:
     branches:
       - development
 
+# GitHub Pages rejects a deployment while another one is in progress, so runs
+# are serialized.
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
 jobs:
   build:
     name: Build Website
